@@ -1,3 +1,39 @@
+> ### LLM Disclosure
+> This part of the project was completed with substantial assistance from LLM (ChatGPT). LLM was used to investigate why the original fluxgui code no longer worked on a modern Debian system, analyze error messages, identify compatibility issues with the current Python/GTK environment, and suggest the commands and code changes needed to get the original application running.
+
+> ### What I did
+> I was responsible for carrying out the proposed steps on my system, providing the resulting terminal output and errors, checking the behavior of the application after each change, and deciding which fixes to apply. The final result was tested on my own Debian installation to confirm that the original fluxgui application could successfully run.
+> 
+> I wanted to run the original fluxgui project on a current Debian installation. I cloned the existing project, attempted to build and run it, investigated the compatibility errors that occurred, and worked through the required fixes with LLM assistance. I applied the changes locally, tested the application, and verified that fluxgui was successfully running on my system before moving on to packaging it as a `.deb`.
+
+# Downloading and Installing .DEB Package
+ ## Installing the Debian Package
+
+ The easiest way to install fluxgui is to download the latest `.deb` package from the project's **[GitHub Releases page](https://github.com/ni6hant/fluxgui/releases)**.
+
+ After downloading the `.deb` file, install it with:
+
+ ```bash
+ sudo apt install ./fluxgui_2.0.1pre+debian1_all.deb
+ ```
+
+ Using `apt` rather than `dpkg` is recommended because `apt` can automatically resolve and install the package's dependencies.
+
+ Once installed, launch fluxgui with:
+
+ ```bash
+ fluxgui
+ ```
+
+ You can also find **f.lux Indicator Applet** in your desktop environment's application menu.
+
+ **Download:** Get the latest `.deb` package from the **[GitHub Releases page](https://github.com/ni6hant/fluxgui/releases)**.
+
+
+
+
+# Older Readme which is untouched.
+
 THIS PACKAGE IS BARELY MAINTAINED
 ======================
 
